@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이시우 · Portfolio · 나의 숲 · TriPlanner</title>
+<meta name="description" content="Flutter 감성 다이어리 앱 나의 숲과 AI 국내 여행 플래너 TriPlanner 포트폴리오">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" aria-label="이시우 포트폴리오 홈"><i aria-hidden="true"></i><span class="bn">이시우</span><span class="be">LEE SI WOO</span></a>
+<button class="navbtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu">≡</button>
+<ul class="menu" id="menu">
+<li><a href="index.html" aria-current="page">홈</a></li>
+<li><a href="forest.html">나의 숲</a></li>
+<li><a href="triplanner.html">TriPlanner</a></li>
+<li><a href="about.html">소개</a></li>
+</ul>
+<a class="pdfbtn" href="portfolio.pdf" target="_blank" rel="noopener" aria-label="포트폴리오 PDF 새 창에서 보기"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>PDF</a></div></header>
+
+<main>
+<section class="band lobby"><div class="wrap">
+<div>
+<div class="eyebrow" style="color:#9aa3b0"><span class="nm">이시우</span> · FRONTEND ENGINEER · PORTFOLIO 2026</div>
+<h1 class="h1" style="margin-top:14px">왜 이렇게 만들었는지<br>설명할 수 있는 개발자</h1>
+<p class="lead">모바일 앱 하나와 웹 서비스 하나로, 기획부터 설계·구현·검증까지의 과정과 기술을 고른 이유를 정리했습니다.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:32px">
+<a class="btn light" href="#work" style="background:#fff;color:var(--ink);border-color:#fff">프로젝트 보기</a>
+<a class="btn light" href="https://github.com/Rus12233" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+</div>
+<div class="stage">
+<a class="frame f1" href="forest.html" aria-label="나의 숲 자세히 보기"><div class="chrome"><div class="d"><span></span><span></span><span></span></div><div class="u">나의 숲</div></div><img src="img/forest-home.jpg" alt="나의 숲 홈 화면 시안"><span class="peek">나의 숲 보기 →</span></a>
+<a class="frame f2" href="triplanner.html" aria-label="TriPlanner 자세히 보기"><div class="chrome"><div class="d"><span></span><span></span><span></span></div><div class="u">TriPlanner</div></div><img src="img/trip-home.jpg" alt="TriPlanner 홈 화면 시안"><span class="peek">TriPlanner 보기 →</span></a>
+</div>
+</div></section>
+
+<section class="band tight" aria-label="핵심 숫자"><div class="wrap">
+<div class="stats" style="border-top:0;border-bottom:0;padding:0">
+<div class="stat"><b>2</b><span>대표 프로젝트 · 개인 1, 팀 1</span></div>
+<div class="stat"><b style="color:var(--g)">40</b><span>나의 숲 테스트 케이스</span></div>
+<div class="stat"><b style="color:var(--b)">508</b><span>TriPlanner 팀 테스트</span></div>
+<div class="stat"><b>5</b><span>기술 선택 기록 (ADR)</span></div>
+</div></div></section>
+
+<section class="band" id="work" style="padding-top:0"><div class="wrap">
+<div class="eyebrow">SELECTED WORK</div>
+<h2 class="h2" style="margin-top:10px">두 프로젝트, 서로 다른 역량</h2>
+<p class="lead">하나는 혼자 끝까지 만든 모바일 앱, 하나는 팀으로 AWS 배포까지 간 웹 서비스입니다.</p>
+<div class="grid mt" style="gap:24px">
+<a class="pcard g" href="forest.html">
+<div class="frame"><img src="img/forest-home.jpg" alt="나의 숲 홈 화면 시안"></div>
+<div><div class="eyebrow" style="color:var(--g)">01 · MOBILE APP · 개인</div><h3>나의 숲</h3>
+<p class="soft" style="margin-top:8px">일기를 쓸 때마다 화분에 물이 주어지고, 기록이 쌓일수록 씨앗이 숲으로 자라는 감성 다이어리 앱</p>
+<dl><dt>담당</dt><dd>기획 · 설계 · 구현 · 테스트</dd><dt>핵심</dt><dd>성장 단계를 저장하지 않고 계산</dd><dt>기술</dt><dd>Flutter · Provider · Hive</dd></dl>
+<span class="go">자세히 보기 →</span></div></a>
+<a class="pcard b" href="triplanner.html">
+<div class="frame"><img src="img/trip-chat.jpg" alt="TriPlanner 여행 챗봇 화면 시안"></div>
+<div><div class="eyebrow" style="color:var(--b)">02 · WEB SERVICE · 팀 3인</div><h3>TriPlanner</h3>
+<p class="soft" style="margin-top:8px">AI 챗봇과 대화하며 일정을 짜고, 출발 전 날씨·미세먼지·기상특보 알림까지 챙기는 국내 여행 플래너</p>
+<dl><dt>담당</dt><dd>UI/UX 제작 · API 연동 · QA</dd><dt>배포</dt><dd>AWS EC2 · RDS · Docker</dd><dt>핵심</dt><dd>AI는 검색된 후보 안에서만 일정을 짬</dd><dt>기술</dt><dd>React · Spring Boot · FastAPI</dd></dl>
+<span class="go">자세히 보기 →</span></div></a>
+</div>
+<p class="cap" style="margin-top:16px">화면은 각 앱의 기능을 바탕으로 만든 디자인 시안이며, 화면 속 기록과 일정은 예시입니다.</p>
+</div></section>
+
+<section class="band" id="role" style="padding-top:0"><div class="wrap">
+<div class="eyebrow">MY ROLE · TriPlanner</div>
+<h2 class="h2" style="margin-top:10px">팀에서 맡은 두 가지 역할</h2>
+<p class="lead">사용자가 보는 화면을 설계하고, 그 화면이 서버와 정확하게 주고받도록 연결했습니다.</p>
+<div class="grid c2 mt role-grid">
+<div class="role-card ux">
+<div class="role-hd"><span class="role-ic" aria-hidden="true">UI</span><div><div class="eyebrow">ROLE 01</div><h3>UI/UX 설계 · 제작</h3></div></div>
+<p class="soft">22개 화면을 하나의 규칙으로 묶고, 기다림·실패·위험 정보처럼 사용자가 불안해지는 순간을 먼저 설계했습니다.</p>
+<ul class="role-list">
+<li><b>디자인 토큰</b>색·모서리·간격을 CSS 변수로 정해 모든 화면이 같은 규칙을 따르게 함</li>
+<li><b>깜빡이지 않는 로딩</b>300ms 안에 끝나는 작업은 로딩 표시를 띄우지 않음</li>
+<li><b>색에만 기대지 않는 경고</b>위험도를 색과 함께 ‘주의’·‘참고’ 글자로 표시, 명도 대비 4.5:1 이상</li>
+<li><b>반응형 · 접근성</b>560 / 720 / 900px 기준 레이아웃, 화면 읽기 프로그램용 aria 속성 123개</li>
+</ul>
+<a class="role-more" href="triplanner.html#role">TriPlanner에서 보기 →</a>
+</div>
+<div class="role-card api">
+<div class="role-hd"><span class="role-ic" aria-hidden="true">API</span><div><div class="eyebrow">ROLE 02</div><h3>API 연동</h3></div></div>
+<p class="soft">화면과 백엔드 서버 사이의 요청·응답을 연결하고, 실패했을 때 화면이 어떻게 반응할지까지 정했습니다.</p>
+<ul class="role-list">
+<li><b>기능별 API 모듈</b>로그인·여행·챗봇·날씨 등 15개 파일, 요청 함수 70개로 나눠 관리</li>
+<li><b>공통 요청 함수</b>로그인 토큰(JWT) 첨부, JSON 변환, 오류 메시지 처리를 한 곳(apiRequest)에서</li>
+<li><b>상태 코드별 화면 반응</b>404면 이미 삭제된 것으로 처리, 409면 확인 단계를 한 번 더 보여줌</li>
+<li><b>오래 걸리는 AI 요청</b>진행 단계 조회로 “날씨를 모으고 있어요” 표시, AbortController로 요청 취소</li>
+</ul>
+<a class="role-more" href="triplanner.html#role">TriPlanner에서 보기 →</a>
+</div>
+</div></div></section>
+
+<section class="band" style="background:var(--wash)"><div class="wrap">
+<div class="eyebrow">WHAT I CAN SHOW</div>
+<h2 class="h2" style="margin-top:10px">확인할 수 있는 작업으로 보여드립니다</h2>
+<div class="grid c4 mt">
+<div class="cap-card" style="background:#fff"><span class="dot" style="background:var(--g)"></span><h3>모바일 앱</h3><p>기록 수로 자라는 5단계 성장 로직, Provider 단방향 상태 흐름, Hive 로컬 저장</p><a href="forest.html#flow">나의 숲 흐름 →</a></div>
+<div class="cap-card" style="background:#fff"><span class="dot" style="background:var(--g)"></span><h3>설계와 검증</h3><p>저장하지 않고 계산하는 순수 모델, 경계값 8개 테스트, 위험 체크리스트</p><a href="forest.html#quality">테스트 보기 →</a></div>
+<div class="cap-card" style="background:#fff"><span class="dot" style="background:var(--b)"></span><h3>백엔드 · DB</h3><p>Controller–Service–Repository 계층, 복합 키 관계형 설계, JWT 인증, AWS 배포</p><a href="triplanner.html#architecture">아키텍처 보기 →</a></div>
+<div class="cap-card" style="background:#fff"><span class="dot" style="background:var(--b)"></span><h3>AI 기능</h3><p>후보 장소 id로만 일정을 짜게 하는 제약, 하이브리드 검색 P@5 0.37 → 0.91</p><a href="triplanner.html#ai">AI 설계 보기 →</a></div>
+</div></div></section>
+</main>
+
+<footer class="band foot"><div class="wrap">
+<h2>코드와 문서는<br>모두 GitHub에 있습니다</h2>
+<a class="ln" href="https://github.com/Rus12233/FinalExam" target="_blank" rel="noopener"><b style="color:var(--g-hi)">나의 숲</b><span>github.com/Rus12233/FinalExam ↗</span></a>
+<a class="ln" href="https://github.com/Gyun-Ryeong/TriPlanner" target="_blank" rel="noopener"><b style="color:var(--b-hi)">TriPlanner</b><span>github.com/Gyun-Ryeong/TriPlanner ↗</span></a>
+<small>© 2026 <span class="nm">이시우</span> · 화면 이미지는 디자인 시안입니다</small>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
